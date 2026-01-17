@@ -1,0 +1,92 @@
+/* app/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-gradient-to-br from-gray-50 via-gray-100 to-gray-50;
+    @apply text-gray-900;
+    @apply font-sans antialiased;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@layer utilities {
+  /* Modern Glass Effect */
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-lg shadow-xl border border-white/20;
+  }
+  
+  /* Smooth Transitions */
+  .transition-all-smooth {
+    @apply transition-all duration-300 ease-in-out;
+  }
+  
+  /* Modern Gradient Backgrounds */
+  .gradient-primary {
+    @apply bg-gradient-to-r from-brand-maroon-700 to-brand-maroon-800;
+  }
+  
+  .gradient-secondary {
+    @apply bg-gradient-to-r from-brand-gold-500 to-brand-gold-600;
+  }
+  
+  /* Hover Lift Effect */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl;
+  }
+  
+  /* Modern Shadow */
+  .shadow-modern {
+    @apply shadow-lg shadow-gray-200/50;
+  }
+}
+
+/* Browser Autofill Fix */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+    box-shadow: 0 0 0 30px white inset !important;
+    -webkit-text-fill-color: #111827 !important;
+}
+
+input:-moz-autofill,
+input:-moz-autofill:hover,
+input:-moz-autofill:focus,
+input:-moz-autofill:active {
+    box-shadow: 0 0 0 30px white inset !important;
+    -webkit-text-fill-color: #111827 !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-maroon-700/30 rounded-full;
+  @apply hover:bg-brand-maroon-700/50;
+}
+
+/* Selection Color */
+::selection {
+  @apply bg-brand-maroon-700/20 text-brand-maroon-900;
+}
+
+/* Focus Visible Ring */
+:focus-visible {
+  @apply outline-none ring-2 ring-brand-maroon-700 ring-offset-2;
+}

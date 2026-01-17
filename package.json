@@ -1,0 +1,29 @@
+{
+  "name": "keyfiroom-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.4",
+    "@heroicons/react": "^2.2.0",
+    "autoprefixer": "^10.4.22",
+    "firebase": "^12.5.0",
+    "html5-qrcode": "^2.3.8",
+    "next": "^14.2.33",
+    "postcss": "^8.5.6",
+    "qrcode.react": "^4.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-qr-code": "^2.0.18",
+    "tailwindcss": "^3.4.18"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.0.3"
+  }
+}

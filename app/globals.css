@@ -1,0 +1,33 @@
+/* app/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- ADD THIS CODE TO FIX BROWSER AUTOFILL --- */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+    /* This is the hack: We use a massive *inset* box shadow
+      to "paint" over the browser's default background color.
+      We set it to white to match your input fields.
+    */
+    box-shadow: 0 0 0 30px white inset !important;
+    
+    /* This forces the text color to be our default gray.
+      Browsers often force it to be black or white.
+      #111827 is Tailwind's 'text-gray-900'
+    */
+    -webkit-text-fill-color: #111827 !important;
+}
+
+/* This is the same rule for Firefox */
+input:-moz-autofill,
+input:-moz-autofill:hover,
+input:-moz-autofill:focus,
+input:-moz-autofill:active {
+    box-shadow: 0 0 0 30px white inset !important;
+    -webkit-text-fill-color: #111827 !important;
+}
